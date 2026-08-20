@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <!-- Font awesome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/hamzeh.css" />
+    <link rel="stylesheet" href="css/framewrok.css" />
+    <title>Settings</title>
+  </head>
+  <body>
+    <!-- Start Dashboard -->
+    <div class="page d-flex">
+      <!-- Start Sidebare -->
+        <nav class="sidebare p-relative bg-white">
+          <div class="title bold fo-20 text-center pd-tp-8 pd-bt-20">
+            Shaltouf
+          </div>
+          <div class="list pd-15 mg-tp-8 auto">
+            <div class="item">
+              <a href="index.html" class="radius-6 cl-black bold-600 a">
+                <i class="fa-regular fa-chart-bar"></i>
+                <span class="hide-mobile pd-lt-5 hide-mobile">Dashboard</span>
+              </a>
+            </div>
+            <div class="item">
+              <a
+                href="settings.html"
+                class="radius-6 cl-black bold-600 a auto active"
+              >
+                <i class="fa-solid fa-gear cl-black"></i>
+                <span class="hide-mobile pd-lt-5">Settings</span>
+              </a>
+            </div>
+            <div class="item">
+              <a href="profile.html" class="radius-6 cl-black bold-600 a auto">
+                <i class="fa-regular fa-user"></i>
+                <span class="hide-mobile pd-lt-5">Profile</span>
+              </a>
+            </div>
+            <div class="item">
+              <a href="projects.html" class="radius-6 cl-black bold-600 a auto">
+                <i class="fa-solid fa-diagram-project"></i>
+                <span class="hide-mobile pd-lt-5">Projects</span>
+              </a>
+            </div>
+            <div class="item">
+              <a href="courses.html" class="radius-6 cl-black bold-600 a auto">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span class="hide-mobile pd-lt-5">Courses</span>
+              </a>
+            </div>
+            <div class="item">
+              <a href="friends.html" class="radius-6 cl-black bold-600 a auto">
+                <i class="fa-regular fa-circle-user"></i>
+                <span class="hide-mobile pd-lt-5">Friends</span>
+              </a>
+            </div>
+            <div class="item">
+              <a href="files.html" class="radius-6 cl-black bold-600 a auto">
+                <i class="fa-regular fa-file"></i>
+                <span class="hide-mobile pd-lt-5">Files</span>
+              </a>
+            </div>
+            <div class="item">
+              <a href="plans.html" class="radius-6 cl-black bold-600 a auto">
+                <i class="fa-regular fa-credit-card"></i>
+                <span class="hide-mobile pd-lt-5">Plans</span>
+              </a>
+            </div>
+          </div>
+        </nav>
+      <!-- End Sidebare -->
+
+      <!-- Start Container -->
+
+      <!-- Start Container -->
+      <div class="container flex">
+        <!-- Start Head -->
+          <header class="head d-flex bg-white pd-18 space-between">
+            <div class="search p-relative">
+              <input
+                class="radius-6 pd-8"
+                type="search"
+                placeholder="Type A Keyword"
+              />
+            </div>
+            <div class="Notification p-relative d-flex align-center gap-10">
+              <i class="fa-regular fa-bell"></i>
+              <img src="images/avatar.png" alt="my profile" />
+            </div>
+          </header>
+        
+        <!-- End Head -->
+
+        <!-- Start Title -->
+        <h1 class="p-relative mg-20">Settings</h1>
+        <!-- End Title -->
+
+        <!-- Start Settings -->
+
+        <div class="cards mg-20 grid gap-20">
+          <!-- Start Site Control -->
+          <div class="site-control pd-18 bg-white radius-10">
+            <h2>Site Control</h2>
+            <p class="pd-tp-10 fo-15 cl-grey fo-16">
+              Control The Website If There Is Maintenance
+            </p>
+            <div class="control between-flex mg-tp-20 mg-bt-20">
+              <div class="">
+                <h3 class="center">Website Control</h3>
+                <p class="cl-grey pd-tp-8">
+                  Open/Close Website And Type The Reason
+                </p>
+              </div>
+
+              <label for="switch">
+                <input
+                  type="checkbox"
+                  class="checkbox-toggle"
+                  id="switch"
+                  checked
+                />
+                <div class="toggle-switch p-relative"></div>
+              </label>
+            </div>
+            <textarea
+              name=""
+              id=""
+              class="br-2 fo-14 pd-lt-8 pd-tp-8 mg-tp-20 radius-6"
+              placeholder="Close Message Content"
+            ></textarea>
+          </div>
+          <!-- End Site Control -->
+          <!-- Start General Info -->
+          <div class="general-info pd-18 bg-white radius-10">
+            <h2>General Info</h2>
+            <p class="pd-tp-10 fo-15 cl-grey">
+              General Information About Your Account
+            </p>
+            <form action="" class="pd-tp-10">
+              <label for="first-name" class="block pd-tp-15 pd-bt-5 cl-grey"
+                >First Name</label
+              >
+              <input
+                type="text"
+                id="first-name"
+                placeholder="First Name"
+                class="wd-full fo-14 radius-6 br-2"
+              />
+              <label for="last-name" class="block pd-tp-15 pd-bt-5 cl-grey"
+                >Last Name</label
+              >
+              <input
+                type="text"
+                id="last-name"
+                placeholder="Last Name"
+                class="wd-full fo-14 radius-6 br-2"
+              />
+              <label for="email" class="block pd-tp-15 pd-bt-5 cl-grey"
+                >Email</label
+              >
+              <input
+                type="email"
+                id="email"
+                placeholder="Email"
+                class="fo-14 radius-6 br-2"
+                disabled
+              />
+              <input
+                type="submit"
+                class="br-none bg-white cl-blue"
+                value="Change"
+              />
+            </form>
+          </div>
+          <!-- End General Info -->
+
+          <!-- Start Security Info -->
+          <div class="security pd-18 bg-white radius-10">
+            <h2>Security Info</h2>
+            <p class="pd-tp-10 fo-15 cl-grey">
+              Security Information About Your Account
+            </p>
+            <div>
+              <div class="content between-flex br-bt pd-tp-20 pd-bt-20">
+                <div class="text">
+                  <p>Password</p>
+                  <p class="cl-grey pd-tp-8">Last Change On 25/10/2021</p>
+                </div>
+                <a href="#" class="button a radius-6">Change</a>
+              </div>
+              <div class="content between-flex br-bt pd-tp-15 pd-bt-20">
+                <div class="text">
+                  <p>Password</p>
+                  <p class="cl-grey pd-tp-8">Last Change On 25/10/2021</p>
+                </div>
+                <label for="switch-2">
+                  <input
+                    type="checkbox"
+                    class="checkbox-toggle"
+                    id="switch-2"
+                    checked
+                  />
+                  <div class="toggle-switch p-relative"></div>
+                </label>
+              </div>
+              <div class="content between-flex pd-tp-15 pd-bt-20">
+                <div class="text">
+                  <p>Password</p>
+                  <p class="cl-grey pd-tp-8">Last Change On 25/10/2021</p>
+                </div>
+                <a href="#" class="devices button a br-bt cl-black radius-6"
+                  >Devices</a
+                >
+              </div>
+            </div>
+          </div>
+          <!-- Start Social Info -->
+          <div class="social-info pd-18 bg-white radius-10">
+            <h2>Social Info</h2>
+            <p class="pd-tp-10 fo-15 cl-grey">Social Media Information</p>
+            <form action="">
+              <div class="x d-flex mg-tp-15">
+                <i
+                  class="fa-brands fa-x-twitter flex-center cl-grey"
+                ></i>
+                <input
+                  type="text"
+                  class="br-2 pd-lt-8 flex"
+                  placeholder="X Username"
+                />
+              </div>
+              <div class="facebook d-flex mg-tp-15">
+                <i
+                  class="fa-brands fa-facebook-f flex-center cl-grey"
+                ></i>
+                <input
+                  type="text"
+                  class="br-2 pd-lt-8 flex"
+                  placeholder="Facebook Username"
+                />
+              </div>
+              <div class="linkedin d-flex mg-tp-15">
+                <i
+                  class="fa-brands fa-linkedin flex-center cl-grey"
+                ></i>
+                <input
+                  type="text"
+                  class="br-2 pd-lt-8 flex"
+                  placeholder="Linkedin Username"
+                />
+              </div>
+              <div class="youtube d-flex mg-tp-15">
+                <i class="fa-brands fa-youtube flex-center cl-grey"></i>
+                <input
+                  type="text"
+                  class="br-2 pd-lt-8 flex"
+                  placeholder="Youtube Username"
+                />
+              </div>
+            </form>
+          </div>
+          <!-- End Social Info -->
+          <!-- Start Widgets Control -->
+          <div class="widgets-control pd-18 bg-white radius-10">
+            <h2>Widgets Control</h2>
+            <p class="pd-tp-10 pd-bt-15 fo-15 cl-grey">Show/Hide Widgets</p>
+            <div class="control-item d-flex align-center gap-10 pd-lt-8 fo-16">
+              <input type="checkbox" id="quick-draft" checked />
+              <label for="quick-draft">Quick Draft</label>
+            </div>
+            <div
+              class="control-item d-flex align-center gap-10 pd-tp-15 pd-lt-8"
+            >
+              <input type="checkbox" id="yearly-targets" checked />
+              <label for="yearly-targets">Yearly Targets</label>
+            </div>
+            <div
+              class="control-item d-flex align-center gap-10 pd-tp-15 pd-lt-8"
+            >
+              <input type="checkbox" id="tickets-statistics" checked />
+              <label for="tickets-statistics">Tickets Statistics</label>
+            </div>
+            <div
+              class="control-item d-flex align-center gap-10 pd-tp-15 pd-lt-8"
+            >
+              <input type="checkbox" id="latest-news" checked />
+              <label for="latest-news">Latest News</label>
+            </div>
+            <div
+              class="control-item d-flex align-center gap-10 pd-tp-15 pd-lt-8"
+            >
+              <input type="checkbox" id="latest-tasks" />
+              <label for="latest-tasks">Latest Tasks</label>
+            </div>
+            <div
+              class="control-item d-flex align-center gap-10 pd-tp-10 pd-lt-8 pd-tp-10"
+            >
+              <input type="checkbox" id="top-search-items" checked />
+              <label for="top-search-items">Top Search Items</label>
+            </div>
+          </div>
+          <!-- End Widgets Control -->
+
+          <!-- Start Backup Manager -->
+          <div class="backup-manager pd-18 bg-white radius-10">
+            <h2>Backup Manager</h2>
+            <p class="pd-tp-10 pd-bt-15 fo-15 cl-grey">
+              Control Backup Time And Location
+            </p>
+            <div class="date d-flex flex-column gap-10 pd-lt-8 br-bt pd-bt-20">
+              <div class="radio-item d-flex gap-10">
+                <input type="radio" id="daily" name="date" value="Daily" />
+                <label for="daily">Daily</label>
+              </div>
+
+              <div class="radio-item d-flex gap-10">
+                <input type="radio" id="weekly" name="date" value="Weekly" />
+                <label for="weekly">Weekly</label>
+              </div>
+
+              <div class="radio-item d-flex gap-10">
+                <input type="radio" id="monthly" name="date" value="Monthly" />
+                <label for="monthly">Monthly</label>
+              </div>
+            </div>
+            <div class="servers pd-tp-20 d-flex flex-column-mobile  gap-10">
+              <div class="sever text-center wd-full">
+                <label class="pd-tp-15 pd-bt-15 br-2 radius-6 block ">
+                  <input type="radio" name="server" />
+                  <i class="fa-solid fa-server auto"></i>
+                  <p class="pd-tp-10">Megaman</p>
+                </label>
+              </div>
+              <div class="sever text-center wd-full">
+                <label class="pd-tp-15 pd-bt-15 br-2 radius-6 block ">
+                  <input type="radio" name="server" checked />
+                  <i class="fa-solid fa-server auto"></i>
+                  <p class="pd-tp-10">Zero</p>
+                </label>
+              </div>
+              <div class="sever text-center wd-full">
+                <label class="pd-tp-15 pd-bt-15 br-2 radius-6 block auto">
+                  <input type="radio" name="server" />
+                  <i class="fa-solid fa-server  auto"></i>
+                  <p class="pd-tp-10">Sigma</p>
+                </label>
+              </div>
+            </div>
+          </div>
+          <!-- End Backup Manager -->
+        </div>
+        <!-- End Settings -->
+      </div>
+      <!-- End Container -->
+    </div>
+  </body>
+</html>

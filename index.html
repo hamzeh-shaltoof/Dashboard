@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <!-- Font awesome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+        <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+        <link rel="stylesheet" href="css/hamzeh.css" />
+    <link rel="stylesheet" href="css/framewrok.css" />
+    <title>Dashboard</title>
+  </head>
+  <body class="">
+    <!-- Start Dashboard -->
+    <div class="page d-flex">
+      <!-- Start Sidebare -->
+      <nav class="sidebare p-relative bg-white">
+        <div class="title bold fo-20 text-center pd-tp-8 pd-bt-20">
+          Shaltouf
+        </div>
+        <div class="list pd-15 mg-tp-8 auto">
+          <div class="item">
+            <a href="index.html" class="radius-6 cl-black bold-600 a active">
+              <i class="fa-regular fa-chart-bar"></i>
+              <span class="hide-mobile pd-lt-5 hide-mobile">Dashboard</span>
+            </a>
+          </div>
+          <div class="item">
+            <a href="settings.html" class="radius-6 cl-black bold-600 a auto">
+              <i class="fa-solid fa-gear cl-black"></i>
+              <span class="hide-mobile pd-lt-5">Settings</span>
+            </a>
+          </div>
+          <div class="item">
+            <a href="profile.html" class="radius-6 cl-black bold-600 a auto">
+              <i class="fa-regular fa-user"></i>
+              <span class="hide-mobile pd-lt-5">Profile</span>
+            </a>
+          </div>
+          <div class="item">
+            <a href="projects.html" class="radius-6 cl-black bold-600 a auto">
+              <i class="fa-solid fa-diagram-project"></i>
+              <span class="hide-mobile pd-lt-5">Projects</span>
+            </a>
+          </div>
+          <div class="item">
+            <a href="courses.html" class="radius-6 cl-black bold-600 a auto">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <span class="hide-mobile pd-lt-5">Courses</span>
+            </a>
+          </div>
+          <div class="item">
+            <a href="friends.html" class="radius-6 cl-black bold-600 a auto">
+              <i class="fa-regular fa-circle-user"></i>
+              <span class="hide-mobile pd-lt-5">Friends</span>
+            </a>
+          </div>
+          <div class="item">
+            <a href="files.html" class="radius-6 cl-black bold-600 a auto">
+              <i class="fa-regular fa-file"></i>
+              <span class="hide-mobile pd-lt-5">Files</span>
+            </a>
+          </div>
+          <div class="item">
+            <a href="plans.html" class="radius-6 cl-black bold-600 a auto">
+              <i class="fa-regular fa-credit-card"></i>
+              <span class="hide-mobile pd-lt-5">Plans</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+      <!-- End Sidebare -->
+
+      <!-- Start Container -->
+      <div class="container flex">
+        <!-- Start Head -->
+        <header class="head d-flex bg-white pd-18 space-between">
+          <div class="search p-relative">
+            <input
+              class="radius-6 pd-8"
+              type="search"
+              placeholder="Type A Keyword"
+            />
+          </div>
+          <div class="Notification p-relative d-flex align-center gap-10">
+            <i class="fa-regular fa-bell"></i>
+            <img src="images/avatar.png" alt="my profile" />
+          </div>
+        </header>
+        <!-- End Head -->
+
+        <!-- Start Title -->
+        <h1 class="p-relative mg-20">Dashboard</h1>
+        <!-- End Title -->
+
+        <!-- Start cards -->
+        <div class="cards mg-20 grid gap-20">
+          <!-- Start Card Welcome -->
+          <div class="welcome radius-10  bg-white d-flex flex-column p-relative ">
+            <div class="welcome-header d-flex space-between">
+              <div class="text">
+                <h2>Welcome</h2>
+                <p>Shaltouf</p>
+              </div>
+              <img src="images/welcome.png" alt="" />
+            </div>
+            <img src="images/avatar.png" alt="" />
+            <div
+              class="user-stats d-flex block-mobile space-between align-center bg-white"
+            >
+              <div class="text text-center flex">
+                <h6 class="bold-600">Hamzeh Shaltouf</h6>
+                <p class="pd-tp-8 cl-grey">Develper</p>
+              </div>
+              <div class="text text-center flex">
+                <h6 class="bold-600">5</h6>
+                <p class="pd-tp-8 cl-grey">Projects</p>
+              </div>
+              <div class="text text-center flex">
+                <h6 class="bold-600">$8500</h6>
+                <p class="pd-tp-8 cl-grey">Earned</p>
+              </div>
+            </div>
+            <a class="button fit a bg-blue radius-6" href="profile.html">Profile</a>
+          </div>
+          <!-- End Card Welcome -->
+
+          <!-- Start Card Quick Draft -->
+          <div class="quick-draft pd-18 bg-white radius-10 ">
+            <h2>Quick Draft</h2>
+            <p class="sub-title fo-15 cl-grey">Write A Draft For Your Ideas</p>
+            <form class="d-flex flex-column gap-10" action="">
+              <input class="pd-8 radius-10" type="text" placeholder="Title" />
+              <textarea
+                class="pd-8 radius-10"
+                name=""
+                id=""
+                placeholder="Your Thought"
+              ></textarea>
+              <button class="radius-6 cl-white br-none" type="submit">Save</button>
+            </form>
+          </div>
+          <!-- End Card Quick Draft -->
+          <!-- Start Card Yearly Targets -->
+
+          <div class="yearly-targets pd-18 bg-white radius-10 ">
+            <h2>Yearly Targets</h2>
+            <p class="sub-title fo-14 cl-grey">Targets Of The Year</p>
+
+            <div class="content">
+              <div class="row d-flex align-center">
+                <div class="icon">
+                  <i
+                    class="fa-solid fa-dollar-sign fa-lg cl-blue blue-transparent d-flex"
+                  ></i>
+                </div>
+                <div class="details flex">
+                  <span>Money</span>
+                  <span class="bold block">$20.000</span>
+                  <div class="progress blue-transparent">
+                    <span
+                      class="bg-blue p-relative block"
+                      data-number="80%"
+                      style="--number: 80"
+                    ></span>
+                  </div>
+                </div>
+              </div>
+              <div class="row d-flex align-center">
+                <div class="icon">
+                  <i
+                    class="fa-solid fa-code fa-lg cl-orange orange-transparent d-flex"
+                  ></i>
+                </div>
+                <div class="details flex">
+                  <span>Projects</span>
+                  <span class="bold block">24</span>
+                  <div class="progress orange-transparent">
+                    <span
+                      class="bg-orange p-relative block"
+                      data-number="55%"
+                      style="--number: 55"
+                    ></span>
+                  </div>
+                </div>
+              </div>
+              <div class="row d-flex align-center">
+                <div class="icon">
+                  <i
+                    class="fa-solid fa-user fa-lg cl-green green-transparent d-flex"
+                  ></i>
+                </div>
+                <div class="details flex">
+                  <span>Team</span>
+                  <span class="bold block">12</span>
+                  <div class="progress green-transparent">
+                    <span
+                      class="bg-green p-relative block"
+                      data-number="75%"
+                      style="--number: 75"
+                    >
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- End Card Yearly Targets -->
+
+          <!-- Start Card Tickets Statistics -->
+          <div class="tickets-statistics pd-18 bg-white radius-10 ">
+            <h2>Tickets Statistics</h2>
+            <p class="sub-title fo-15 cl-grey">
+              Everything About Support Tickets
+            </p>
+            <div class="boxes grid">
+              <div
+                class="box br-2  d-flex flex-column align-center pd-18 radius-10 cl-grey"
+              >
+                <i class="fa-regular fa-rectangle-list cl-orange fa-2x"></i>
+                <span class="cl-black bold">2500</span>Total
+              </div>
+              <div
+                class="box br-2  d-flex flex-column align-center pd-18 radius-10 cl-grey"
+              >
+                <i class="fa-solid fa-spinner fa-2x cl-blue"></i>
+                <span class="cl-black bold">500</span>Pending
+              </div>
+              <div
+                class="box br-2  d-flex flex-column align-center pd-18 radius-10 cl-grey"
+              >
+                <i class="fa-regular fa-circle-check fa-2x cl-green"></i>
+                <span class="cl-black bold">1900</span>Closed
+              </div>
+              <div
+                class="box br-2  d-flex flex-column align-center pd-18 radius-10 cl-grey"
+              >
+                <i class="fa-regular fa-rectangle-xmark fa-2x cl-red"></i>
+                <span class="cl-black bold">100</span>Deleted
+              </div>
+            </div>
+          </div>
+          <!-- End Card Tickets Statistics -->
+
+          <!-- Start Cards Latest News -->
+          <div class="latest-news bg-white radius-10 ">
+            <h2 class="mg-bt-8">Latest News</h2>
+            <div class="news-row text-align-mobile br-bt  d-flex flex-column-mobile align-center gap-20">
+              <img src="images/news-01.png" class="radius-6" alt="" />
+              <div class="info">
+                <h3>Created SASS Section</h3>
+                <p class="fo-14">New SASS Examples & Tutorials</p>
+              </div>
+              <div class="date fit radius-6">3 Days Ago</div>
+            </div>
+            <div class="news-row text-align-mobile br-bt  d-flex flex-column-mobile align-center gap-20">
+              <img src="images/news-02.png" class="radius-6" alt="" />
+              <div class="info">
+                <h3>Changed The Design</h3>
+                <p class="fo-14">A Brand New Website Design</p>
+              </div>
+              <div class="date fit radius-6">5 Days Ago</div>
+            </div>
+            <div class="news-row text-align-mobile br-bt  d-flex flex-column-mobile align-center gap-20">
+              <img src="images/news-03.png" class="radius-6" alt="" />
+              <div class="info">
+                <h3>Team Increased</h3>
+                <p class="fo-14">3 Developers Joined The Team</p>
+              </div>
+              <div class="date fit radius-6">7 Days Ago</div>
+            </div>
+            <div class="news-row text-align-mobile d-flex flex-column-mobile align-center gap-20">
+              <img src="images/news-04.png" class="radius-6" alt="" />
+              <div class="info">
+                <h3>Added Payment Gateway</h3>
+                <p class="fo-14">Many New Payment Gateways Added</p>
+              </div>
+              <div class="date fit radius-6">9 Days Ago</div>
+            </div>
+          </div>
+          <!-- End cards Latest News -->
+
+          <!-- Start cards Latest Tasks -->
+          <div class="latest-tasks bg-white radius-10 ">
+            <h2 class="mg-bt-8">Latest Tasks</h2>
+            <div class="tasks">
+              <div class="task between-flex br-bt ">
+                <div class="content">
+                  <h3 class="title bold mg-bt-8">Record One New Video</h3>
+                  <p class="description fo-14 cl-grey">
+                    Record Python Create Exe Project
+                  </p>
+                </div>
+                <i class="fa-regular fa-trash-can delete fa-1x"></i>
+              </div>
+              <div class="task between-flex br-bt ">
+                <div class="content">
+                  <h3 class="title bold mg-bt-8">Write Article</h3>
+                  <p class="description fo-14 cl-grey">
+                    Write Low Level vs High Level Languages
+                  </p>
+                </div>
+                <i class="fa-regular fa-trash-can delete fa-1x"></i>
+              </div>
+              <div class="task between-flex br-bt ">
+                <div class="content">
+                  <h3 class="title bold mg-bt-8">Finish Project</h3>
+                  <p class="description fo-14 cl-grey">
+                    Publish Academy Programming Project
+                  </p>
+                </div>
+                <i class="fa-regular fa-trash-can delete fa-1x"></i>
+              </div>
+              <div class="task between-flex br-bt  complete">
+                <div class="content">
+                  <h3 class="title bold mg-bt-8">Attend The Meeting</h3>
+                  <p class="description fo-14 cl-grey">
+                    Attend The Project Business Analysis Meeting
+                  </p>
+                </div>
+                <i class="fa-regular fa-trash-can delete fa-1x"></i>
+              </div>
+              <div class="task between-flex br-bt ">
+                <div class="content">
+                  <h3 class="title bold mg-bt-8">Finish Lesson</h3>
+                  <p class="description fo-14 cl-grey">Finish Teaching Flex Box</p>
+                </div>
+                <i class="fa-regular fa-trash-can delete fa-1x"></i>
+              </div>
+            </div>
+          </div>
+          <!-- End Cards Latest Tasks -->
+
+          <!-- Start Cards Top Search Items -->
+          <div class="top-search-items pd-18 bg-white radius-10 ">
+            <h2>Top Search Items</h2>
+            <div
+              class="sub-title between-flex fo-14 cl-grey"
+            >
+              <p>Keyword</p>
+              <p>Search Count</p>
+            </div>
+            <div class="content between-flex">
+              <span>Programming</span>
+              <span class="radius-6">220</span>
+            </div>
+            <div class="content between-flex">
+              <span>JavaScript</span>
+              <span class="radius-6">220</span>
+            </div>
+            <div class="content between-flex">
+              <span>Programming</span>
+              <span class="radius-6">180</span>
+            </div>
+            <div class="content between-flex">
+              <span>C#</span>
+              <span class="radius-6">160</span>
+            </div>
+            <div class="content between-flex">
+              <span>Design</span>
+              <span class="radius-6">110</span>
+            </div>
+            <div class="content between-flex">
+              <span>Logic</span>
+              <span class="radius-6">95</span>
+            </div>
+          </div>
+          <!-- End cards Top Search Items -->
+
+          <!-- Start cards Latest Uploads -->
+          <div class="latest-uploads pd-18 bg-white radius-10 ">
+            <h2>Latest Uploads</h2>
+            <div class="files">
+              <div class="container-file between-flex br-bt  ">
+                <div class="d-flex align-center gap-10">
+                  <img src="images/pdf.svg" alt="" />
+                  <div>
+                    <span class="block">my-file.pdf</span>
+                    <span class="cl-grey fo-14">Shaltouf</span>
+                  </div>
+                </div>
+                <span class="radius-6">2.9mb</span>
+              </div>
+              <div class="container-file between-flex br-bt ">
+                <div class="d-flex align-center gap-10">
+                  <img src="images/avi.svg" alt="" />
+                  <div>
+                    <span class="block">My-Video-File.avi</span>
+                    <span class="cl-grey fo-14">Admin</span>
+                  </div>
+                </div>
+                <span class="radius-6">4.9mb</span>
+              </div>
+              <div class="container-file between-flex br-bt ">
+                <div class="d-flex align-center gap-10">
+                  <img src="images/psd.svg" alt="" />
+                  <div>
+                    <span class="block">My-Psd-File.pdf</span>
+                    <span class="cl-grey fo-14">Osama</span>
+                  </div>
+                </div>
+                <span class="radius-6">4.5mb</span>
+              </div>
+              <div class="container-file between-flex br-bt ">
+                <div class="d-flex align-center gap-10">
+                  <img src="images/zip.svg" alt="" />
+                  <div>
+                    <span class="block">My-Zip-File.pdf</span>
+                    <span class="cl-grey fo-14">User</span>
+                  </div>
+                </div>
+                <span class="radius-6">8.9mb</span>
+              </div>
+              <div class="container-file between-flex br-bt ">
+                <div class="d-flex align-center gap-10">
+                  <img src="images/dll.svg" alt="" />
+                  <div>
+                    <span class="block">My-DLL-File.pdf</span>
+                    <span class="cl-grey fo-14">Admin</span>
+                  </div>
+                </div>
+                <span class="radius-6">4.9mb</span>
+              </div>
+              <div class="container-file between-flex">
+                <div class="d-flex align-center gap-10">
+                  <img src="images/eps.svg" alt="" />
+                  <div>
+                    <span class="block">My-Eps-File.pdf</span>
+                    <span class="cl-grey fo-14">Designer</span>
+                  </div>
+                </div>
+                <span class="radius-6">8.9mb</span>
+              </div>
+            </div>
+          </div>
+          <!-- End cards Latest Uploads -->
+
+          <!-- Start Cards Last Project Progress -->
+          <div class="project-progress pd-18 bg-white p-relative radius-10 ">
+            <h2>Last Project Progress</h2>
+            <div class="list p-relative ">
+              <div class="p-relative">Got The Project</div>
+              <div class="p-relative">Started The Project</div>
+              <div class="p-relative">The Project About To Finish</div>
+              <div class="p-relative">Test The Project</div>
+              <div class="p-relative">Finish The Project & Get Money</div>
+            </div>
+            <img class="hide-mobile" src="/images/project.png" alt="" />
+          </div>
+          <!-- End Cards Last Project Progress -->
+          <!-- Start Cards Reminders -->
+          <div class="reminders pd-18 bg-white radius-10 ">
+            <h2>Reminders</h2>
+            <div class="content mg-bt-8 p-relative">
+              <h3 class="pd-tp-8">Check My Tasks List</h3>
+              <p class="pd-tp-8">28/09/2026 - 12:00am</p>
+            </div>
+            <div class="content mg-bt-8 p-relative">
+              <h3 class="pd-tp-8">Check My Projects</h3>
+              <p class="pd-tp-8">26/10/2026 - 12:00am</p>
+            </div>
+            <div class="content mg-bt-8 p-relative">
+              <h3 class="pd-tp-8">Call All My Clients</h3>
+              <p class="pd-tp-8">05/11/2026 - 12:00am</p>
+            </div>
+            <div class="content mg-bt-8 p-relative">
+              <h3 class="pd-tp-8">Finish The Development Workshop</h3>
+              <p class="pd-tp-8">20/12/2026 - 12:00am</p>
+            </div>
+          </div>
+          <!-- End Cards Reminders -->
+
+          <!-- Start Cards Latest Post -->
+          <div class="latest-post pd-18 bg-white radius-10 ">
+            <h2>Latest Post</h2>
+            <div class="d-flex align-center gap-10 pd-bt-20 br-bt ">
+              <img src="images/avatar.png" alt="" />
+              <div>
+                <h4>Hamzeh Shaltouf</h4>
+                <p>About 3 Hours Ago</p>
+              </div>
+            </div>
+  
+            <div class="text br-bt ">
+              You can fool all of the people some of the time, and some of the
+              people all of the time, but you can't fool all of the people all
+              of the time.
+            </div>
+            <div class="post-stats d-flex space-between align-center cl-grey">
+              <div class="love">
+                <i class="fa-regular fa-heart"></i>
+                <span>1.8K</span>
+              </div>
+              <div class="comment">
+                <i class="fa-regular fa-comments"></i>
+                <span>500</span>
+              </div>
+            </div>
+          </div>
+          <!-- End Cards Latest Post -->
+
+          <!-- Start Cards Social Media Stats -->
+          <div class="social-media-stats pd-18 bg-white radius-10 ">
+            <h2>Social Media Stats</h2>
+            <div class="boxes d-flex flex-column gap-10">
+              <div
+                class="social d-flex space-between align-center x p-relative"
+              >
+                <div class="d-flex align-center gap-15">
+                  <i
+                    class="fa-brands fa-x-twitter fa-2x cl-white d-flex align-center x"
+                  ></i>
+                  <p>90K Followers</p>
+                </div>
+                <a class="radius-6 cl-white a fit x fo-14" href="#"
+                  >Follow</a
+                >
+              </div>
+              <div class="social d-flex space-between align-center facebook">
+                <div class="d-flex align-center gap-15">
+                  <i
+                    class="fa-brands fa-facebook-f fa-2x cl-white d-flex align-center facebook"
+                  ></i>
+                  <p>2M Like</p>
+                </div>
+                <a class="radius-6 cl-white a fit fo-14" href="#">Like</a>
+              </div>
+              <div class="social d-flex space-between align-center youtube">
+                <div class="d-flex align-center gap-15">
+                  <i
+                    class="fa-brands fa-youtube fa-2x cl-white bg-red d-flex align-center youtube"
+                  ></i>
+                  <p>1M Subs</p>
+                </div>
+                <a class="radius-6 cl-white bg-red a fit youtube fo-14" href="#"
+                  >Subscribe</a
+                >
+              </div>
+              <div class="social d-flex space-between align-center linkedin">
+                <div class="d-flex align-center gap-15">
+                  <i
+                    class="fa-brands fa-linkedin fa-2x cl-white d-flex align-center linkedin"
+                  ></i>
+                  <p>70K Followers</p>
+                </div>
+                <a class="radius-6 cl-white a fit linkedin fo-14" href="#"
+                  >Follow</a
+                >
+              </div>
+            </div>
+          </div>
+          <!-- End Cards Social Media Stats -->
+        </div>
+
+        <!-- End Card -->
+
+        <div class="project-table pd-18 mg-20 bg-white radius-10">
+          <h2>Project</h2>
+          <div class="table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Finish Date</th>
+                  <th>Client</th>
+                  <th>Price</th>
+                  <th>Team</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Ministry Wikipedia</td>
+                  <td>10 May 2022</td>
+                  <td>Ministry</td>
+                  <td>$5300</td>
+                  <td>
+                    <div class="team-avatars">
+                      <img class="br-cycle" src="images/team-01.png" alt="Team Member" />
+                      <img class="br-cycle" src="images/team-02.png" alt="Team Member" />
+                      <img class="br-cycle" src="images/team-03.png" alt="Team Member" />
+                      <img class="br-cycle" src="images/team-04.png" alt="Team Member" />
+                    </div>
+                  </td>
+                  <td>
+                    <span
+                      class="status pending fo-14 radius-6 cl-white bg-orange"
+                      >Pending</span
+                    >
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>Elzero Shop</td>
+                  <td>12 Oct 2021</td>
+                  <td>Elzero Company</td>
+                  <td>$1500</td>
+                  <td>
+                    <div class="team-avatars">
+                      <img class="br-cycle" src="images/team-01.png" alt="Team Member" />
+                      <img class="br-cycle" src="images/team-02.png" alt="Team Member" />
+                      <img class="br-cycle" src="images/team-04.png" alt="Team Member" />
+                    </div>
+                  </td>
+                  <td>
+                    <span
+                      class="status in-progress fo-14 radius-6 cl-white bg-blue"
+                      >In Progress</span
+                    >
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>Bouba App</td>
+                  <td>05 Sep 2021</td>
+                  <td>Bouba</td>
+                  <td>$800</td>
+                  <td>
+                    <div class="team-avatars">
+                      <img class="br-cycle" src="images/team-02.png" alt="Team Member" />
+                      <img class="br-cycle" src="images/team-05.png" alt="Team Member" />
+                    </div>
+                  </td>
+                  <td>
+                    <span
+                      class="status completed fo-14 radius-6 cl-white bg-green"
+                      >Completed</span
+                    >
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>Mahmoud Website</td>
+                  <td>22 May 2021</td>
+                  <td>Mahmoud</td>
+                  <td>$600</td>
+                  <td>
+                    <div class="team-avatars">
+                      <img class="br-cycle" src="images/team-01.png" alt="Team Member" />
+                      <img class="br-cycle" src="images/team-05.png" alt="Team Member" />
+                    </div>
+                  </td>
+                  <td>
+                    <span
+                      class="status completed fo-14 radius-6 cl-white bg-green"
+                      >Completed</span
+                    >
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>Sayed Website</td>
+                  <td>24 May 2021</td>
+                  <td>Sayed</td>
+                  <td>$300</td>
+                  <td>
+                    <div class="team-avatars">
+                      <img class="br-cycle" src="images/team-03.png" alt="Team Member" />
+                      <img class="br-cycle" src="images/team-04.png" alt="Team Member" />
+                    </div>
+                  </td>
+                  <td>
+                    <span class="status rejected fo-14 radius-6 cl-white bg-red"
+                      >Rejected</span
+                    >
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>Arena Application</td>
+                  <td>01 Mar 2021</td>
+                  <td>Arena Company</td>
+                  <td>$2600</td>
+                  <td>
+                    <div class="team-avatars">
+                      <img class="br-cycle" src="images/team-01.png" alt="Team Member" />
+                      <img class="br-cycle" src="images/team-02.png" alt="Team Member" />
+                      <img class="br-cycle" src="images/team-04.png" alt="Team Member" />
+                      <img class="br-cycle" src="images/team-05.png" alt="Team Member" />
+                    </div>
+                  </td>
+                  <td>
+                    <span
+                      class="status completed fo-14 radius-6 cl-white bg-green"
+                      >Completed</span
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <!-- End Container -->
+    </div>
+  </body>
+</html>
